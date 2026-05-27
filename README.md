@@ -78,26 +78,43 @@ banhalzido/
 ---
 
 🚦 Current Status
+
 ⬜ 기획 및 와이어프레임 설계 완료
+
+
 ⬜ UI/UX 상세 디자인 및 그래픽 에셋(SVG 로고) 제작 완료
+
 🟥 메인 페이지 퍼블리싱 진행 중 (Bootstrap 그리드 마크업 및 Swiper, GSAP 인터랙션 정밀 구현 단계)
+
 ⬜ 서브 페이지(여행 리스트, 신청 가이드, 후기) 순차 마크업 예정
+
 ⬜ 전체 크로스 브라우징 및 반응형 검수 예정
+
 
 ---
 
 🔗 Links
+
 Design Resource: Figma 상세 디자인 및 프로토타입 링크
+
 Live Demo: GitHub Pages 배포 링크
+
 
 ---
 
 📝 Git Convention
+
 [Feat],새로운 기능 이나 페이지 마크업 추가
+
 [Design],CSS 스타일 수정 및 UI 디자인 요소 변경
+
 [Fix],"버그, 마크업 오류, CSS 깨짐 현상 수정"
+
 [Refactor],코드 개선 (기능 변화 없이 구조만 정돈)
+
 [Docs],README.md 등 문서 수정 및 추가
+
 [Chore],"플러그인 라이브러리 추가, 폴더 구조 변경 등 기타 작업"
+
 
 
