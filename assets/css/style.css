@@ -1,0 +1,23 @@
+/* ========================================
+   커스텀 메인 레이아웃 및 부트스트랩 오버라이딩 스타일
+   ======================================== */
+
+/* 전역 스타일 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #333;
+    background-color: #fff;
+}
+
+/* 부트스트랩 오버라이딩 */
+.container {
+    max-width: 1200px;
+}
+
+/* 추가 스타일은 여기에 작성 */
